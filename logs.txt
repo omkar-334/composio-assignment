@@ -1,0 +1,100 @@
+
+~/Downloads/dep-graph
+❯ venv
+🆕 Creating .venv with Python 3.12
+Using CPython 3.12.12
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+Resolved 30 packages in 166ms
+Prepared 30 packages in 8ms
+Installed 30 packages in 99ms
+ + appnope==0.1.4
+ + asttokens==3.0.1
+ + comm==0.2.3
+ + debugpy==1.8.20
+ + decorator==5.2.1
+ + executing==2.2.1
+ + ipykernel==7.2.0
+ + ipython==9.11.0
+ + ipython-pygments-lexers==1.1.1
+ + jedi==0.19.2
+ + jupyter-client==8.8.0
+ + jupyter-core==5.9.1
+ + matplotlib-inline==0.2.1
+ + nest-asyncio==1.6.0
+ + packaging==26.0
+ + parso==0.8.6
+ + pexpect==4.9.0
+ + platformdirs==4.9.4
+ + prompt-toolkit==3.0.52
+ + psutil==7.2.2
+ + ptyprocess==0.7.0
+ + pure-eval==0.2.3
+ + pygments==2.19.2
+ + python-dateutil==2.9.0.post0
+ + pyzmq==27.1.0
+ + six==1.17.0
+ + stack-data==0.6.3
+ + tornado==6.5.5
+ + traitlets==5.14.3
+ + wcwidth==0.6.0
+
+~/Downloads/dep-graph
+.venv ❯ sh upload.sh omkarkabde@gmail.com  
+Downloading session collector installer...
+Installing session collector via /var/folders/yj/4vncbgqn74zbh74j3rc6th9c0000gp/T/tmp.QfKTbkTgOd/install-session-collector.sh (latest)...
+Installing session collector sha-6cec1171a27f for darwin-arm64
+Downloading https://eng.hiring.composio.io/api/agent-sessions/static-binary/agent-session-collector--sha-6cec1171a27f--collect-agent-sessions-darwin-arm64.tar.gz
+########################################################################################################################################## 100.0%
+Installed: /Users/omkar/.cache/composio-session-collector/collect-agent-sessions
+Collecting agent sessions (last 90 minutes)...
+s{  
+  "projectRoot": "/Users/omkar/Downloads/dep-graph",
+  "outputDir": "/Users/omkar/Downloads/dep-graph/agent-sessions",
+  "windowMinutes": 90,
+  "totalArtifacts": 4
+}
+Creating zip file...
+  adding: scaffold.sh (deflated 50%)
+  adding: requirements.txt (stored 0%)
+  adding: .claude/ (stored 0%)
+  adding: .claude/settings.local.json (deflated 55%)
+  adding: devlog.md (deflated 50%)
+  adding: readme.md (deflated 49%)
+  adding: agent-sessions/ (stored 0%)
+  adding: agent-sessions/claude/ (stored 0%)
+  adding: agent-sessions/claude/-Users-omkar-Downloads-dep-graph/ (stored 0%)
+  adding: agent-sessions/claude/-Users-omkar-Downloads-dep-graph/7b8ea7e7-95c6-4806-ae9b-646001a24512/ (stored 0%)
+  adding: agent-sessions/claude/-Users-omkar-Downloads-dep-graph/7b8ea7e7-95c6-4806-ae9b-646001a24512/subagents/ (stored 0%)
+  adding: agent-sessions/claude/-Users-omkar-Downloads-dep-graph/7b8ea7e7-95c6-4806-ae9b-646001a24512/subagents/agent-af21687bf61188b15.jsonl (deflated 82%)
+  adding: agent-sessions/claude/-Users-omkar-Downloads-dep-graph/7b8ea7e7-95c6-4806-ae9b-646001a24512/subagents/agent-a43438761cc3f3571.jsonl (deflated 78%)
+  adding: agent-sessions/claude/-Users-omkar-Downloads-dep-graph/7b8ea7e7-95c6-4806-ae9b-646001a24512/subagents/agent-ae874447710260ddd.jsonl (deflated 82%)
+  adding: agent-sessions/claude/-Users-omkar-Downloads-dep-graph/7b8ea7e7-95c6-4806-ae9b-646001a24512.jsonl (deflated 84%)
+  adding: agent-sessions/manifest.json (deflated 86%)
+  adding: upload.sh (deflated 67%)
+  adding: output_graph.html (deflated 89%)
+  adding: tsconfig.json (deflated 49%)
+  adding: data/ (stored 0%)
+  adding: data/github_tools_v2.json (deflated 90%)
+  adding: data/googlesuper_tools_v2.json (deflated 88%)
+  adding: old_output/ (stored 0%)
+  adding: old_output/dep_graph_3.html (deflated 90%)
+  adding: old_output/dep_graph_2.html (deflated 89%)
+  adding: src/ (stored 0%)
+  adding: src/config.py (deflated 46%)
+  adding: src/build_graph.py (deflated 64%)
+  adding: src/visualize.py (deflated 58%)
+  adding: src/index.ts (deflated 44%)
+  adding: src/main.py (deflated 51%)
+  adding: src/fetch_tools.py (deflated 55%)
+Uploading submission...
+Submission successful!
+{
+  "success": true,
+  "message": "Submission received",
+  "id": "cmn50q0p10000lg043t76956f",
+  "fileUrl": "https://utfs.io/f/aTVGsq8yeOFmCbjETRhLI89RsprzkThlF7NK6dP2bioZ5QgA",
+  "evalPrUrl": "https://github.com/ComposioHQ/eng-hiring/pull/222",
+  "evalPrNumber": 222,
+  "evalTraceUrl": "https://eng.hiring.composio.io/pr/222/traces"
+}
